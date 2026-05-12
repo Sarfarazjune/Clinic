@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Background pure white for clinical cleanliness */
+    --background: 0 0% 100%;
+    /* Text dark navy */
+    --foreground: 210 40% 15%;
+    
+    /* Muted backgrounds (very light teal/gray) */
+    --muted: 180 20% 96%;
+    --muted-foreground: 210 20% 45%;
+    
+    /* Primary Teal/Blue (Medical) */
+    --primary: 185 65% 30%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary Navy */
+    --secondary: 215 50% 22%;
+    --secondary-foreground: 0 0% 100%;
+    
+    /* Accent Soft Teal */
+    --accent: 180 40% 90%;
+    --accent-foreground: 185 65% 30%;
+    
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Cards */
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 15%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 15%;
+    
+    /* Borders light gray/teal */
+    --border: 180 20% 90%;
+    --input: 180 20% 90%;
+    
+    /* Focus rings */
+    --ring: 185 65% 30%;
+    
+    /* Professional radius */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 215 50% 10%;
+    --foreground: 0 0% 100%;
+    
+    --muted: 215 30% 15%;
+    --muted-foreground: 210 20% 70%;
+    
+    --primary: 185 50% 40%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 215 30% 20%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --accent: 185 50% 20%;
+    --accent-foreground: 185 50% 90%;
+    
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --card: 215 40% 12%;
+    --card-foreground: 0 0% 100%;
+    
+    --popover: 215 40% 12%;
+    --popover-foreground: 0 0% 100%;
+    
+    --border: 215 30% 20%;
+    --input: 215 30% 20%;
+    --ring: 185 50% 40%;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "DM Sans", sans-serif;
+    overflow-x: clip;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-feature-settings: "rlig" 1, "calt" 1;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.625;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+    color: hsl(var(--secondary));
+  }
+
+  .font-tagline {
+    font-family: "Playfair Display", serif;
+  }
+
+  p {
+    max-width: 65ch;
+  }
+
+  a, button, .card-transition {
+    transition: all 0.3s ease;
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      max-width: 1200px;
+    }
+  }
+}
